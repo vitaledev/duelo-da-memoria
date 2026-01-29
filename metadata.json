@@ -1,0 +1,5 @@
+{
+  "name": "Speed Duel Memory",
+  "description": "A high-energy, P2P multiplayer memory game where players race to clear identical boards. Runs entirely in the browser using PeerJS.",
+  "requestFramePermissions": []
+}
